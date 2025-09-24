@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSEUDOCLASES</title>
+
+    <style>
+        button:hover {
+            font-weight: bold;
+            color: yellowgreen;
+            background-color: blueviolet;
+            border-radius: 20px;
+        }
+
+        p:first-child::first-letter {
+            color: rebeccapurple;
+            font-size: 75px;
+            font-family: Georgia;
+            float: left;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Una pseudoclase es un tipo de selector que posibilita aplicar estilo segun el estado de un elemento -->
+    <!-- Para ejemplificar: cambiar el estilo del boton que se muestra a continuacion cuando el cursor del raton
+    (evento hover) o la manito del raton este sobre el elemento boton -->
+
+    <button>Pon la manito del raton sobre mi</button>
+
+    <!-- Pseudoelemento: Permite seleccionar una parte del contenido del elemento.
+    Para ejemplificar: Vamos a seleccionar el primer parrafo hijo de un elemento div, y de ese primer parrafo la
+    primera linea, y de esa primera linea la primera letra y le vamos a dar un estilo concreto. -->
+
+    <div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab nesciunt, omnis consequatur, quae doloribus molestias tempora ipsum perferendis maxime sunt quam expedita quas earum iure consequuntur explicabo odit! Temporibus, odio.</p>
+        <p>Officiis reiciendis rerum nihil est sit soluta consequatur provident illum. Nisi doloribus cumque architecto reprehenderit perspiciatis! Necessitatibus temporibus a qui voluptate ea, hic aspernatur quasi dolorum ullam amet nesciunt molestiae!</p>
+        <p>Ratione, accusantium minus. Temporibus quis maxime molestiae tempore sint id excepturi aut ipsa repellat quas omnis, perferendis sapiente ab ducimus eaque nisi harum voluptatibus voluptates et in pariatur inventore veritatis!</p>
+    </div>
+</body>
+</html>
